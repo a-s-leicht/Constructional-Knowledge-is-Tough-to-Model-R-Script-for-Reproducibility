@@ -2,7 +2,9 @@
 # AUTHOR
 # ==============================================================================
 
-# Arthur Stéphane Leicht
+# Arthur Leicht
+# Université de Lille
+# This work is licensed under a ‘CC BY 4.0’ licence.
 
 
 # ==============================================================================
@@ -66,7 +68,7 @@ library(ggeffects)
 
 # Read the CSV file while skipping the first 19 lines (metadata)
 data <- read.csv(
-  "data_v1 - Sheet1.csv", 
+  "data_v1_0_3 - Sheet1.csv", 
   skip = 19, 
   header = TRUE, 
   stringsAsFactors = FALSE)
